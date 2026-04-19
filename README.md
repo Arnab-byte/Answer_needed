@@ -1,2 +1,3 @@
 # Answer_needed
+just needed an explanation of a SQL query....
 https://leetcode.com/problems/primary-department-for-each-employee/submissions/1982775317
